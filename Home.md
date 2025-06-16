@@ -1,7 +1,7 @@
 # Reference
 
 - [Mastering EKS scaling with Karpenter: A practical guide](https://gitlab.com/MaxnervaEV/dbg-ev-offboard/infastructure/squach/-/wikis/Mastering-EKS-scaling-with-Karpenter:-A-practical-guide)
-- [Kubernetes Pod Concepts](https://gitlab.com/MaxnervaEV/dbg-ev-offboard/infastructure/squach/-/wikis/Kubernetes-Pod-Concepts)
+- [Kubernetes Pod Concepts](https://github.com/sonqn/squach/wiki/Kubernetes-Pod-Concepts)
 - [The Kubernetes Introduction](https://gitlab.com/MaxnervaEV/dbg-ev-offboard/infastructure/squach/-/wikis/The-Kubernetes-Introduction)
 - [DevOps notes](https://gitlab.com/MaxnervaEV/dbg-ev-offboard/infastructure/squach/-/wikis/DevOps-notes)
 - [Jenkins notes](https://gitlab.com/MaxnervaEV/dbg-ev-offboard/infastructure/squach/-/wikis/Jenkins-notes)
